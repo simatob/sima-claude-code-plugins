@@ -1,0 +1,12 @@
+{
+  "name": "hud",
+  "description": "Real-time statusline HUD — context usage, cost, git info, burn rate",
+  "version": "1.0.0",
+  "author": {
+    "name": "Sima"
+  },
+  "homepage": "https://github.com/simatob/sima-plugins",
+  "repository": "https://github.com/simatob/sima-plugins",
+  "license": "MIT",
+  "keywords": ["hud", "statusline", "monitoring", "context", "cost"]
+}

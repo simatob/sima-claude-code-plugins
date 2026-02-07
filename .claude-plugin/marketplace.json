@@ -1,0 +1,21 @@
+{
+  "name": "sima-plugins",
+  "owner": {
+    "name": "Sima"
+  },
+  "metadata": {
+    "description": "Claude Code plugins by Sima",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "hud",
+      "source": "./plugins/hud",
+      "description": "Real-time statusline HUD — context, cost, git, burn rate",
+      "version": "1.0.0",
+      "author": {
+        "name": "Sima"
+      }
+    }
+  ]
+}
